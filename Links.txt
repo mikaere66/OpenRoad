@@ -1,0 +1,24 @@
+
+https://catalogue.data.govt.nz/dataset/tms-daily-traffic-counts-api4
+https://opendata-nzta.opendata.arcgis.com/api/download/v1/items/898e77d403c443c4961ada073d144735/geojson?layers=0
+
+https://github.com/MKergall/osmbonuspack/wiki/Tutorial_4
+
+https://medium.com/@wajahatiqbalwaji/dynamic-content-delivery-with-polymorphic-types-a-comprehensive-guide-c519ffaac6be
+
+https://developer.android.com/guide/navigation/navigation-3/save-state#scoping-viewmodels
+
+https://stackoverflow.com/questions/38688111/kotlin-iterate-over-components-of-object/38688203#38688203
+
+https://jqlang.org/manual/
+
+https://gdal.org/en/stable/programs/ogr2ogr.html
+https://www.bostongis.com/printerfriendly.aspx?content_name=ogr_cheatsheet
+
+https://medium.com/telepass-digital/how-to-show-a-pdf-with-jetpack-compose-74fc773adbd0
+https://stackoverflow.com/questions/65921799/how-to-convert-dp-to-pixels-in-android-jetpack-compose/65921800
+
+SpeedZones: 60950 Polygons (8,834,318 Coords) + 1598 MultiPolygons (18,476,168 Coords)
+https://stackoverflow.com/questions/43469103/process-huge-geojson-file-with-jq/43510749
+
+https://www.baeldung.com/kotlin/result-class

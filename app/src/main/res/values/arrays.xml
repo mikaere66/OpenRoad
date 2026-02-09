@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="dataset_titles">
+        <item>@string/app_name</item><!-- Placeholder -->
+        <item><![CDATA[National <B>Speed Limit</B> Register]]></item>
+        <item><![CDATA[RCA <B>Programme Inclusion</B>]]></item>
+        <item><![CDATA[<B>Restrictions</B>: RCA <B>Bridges</B>]]></item>
+        <item><![CDATA[<B>Restrictions</B>: RCA <B>Roads</B>]]></item>
+        <item><![CDATA[<B>Restrictions</B>: <B>SH</B> Bridges]]></item>
+        <item><![CDATA[<B>Road</B> or <B>Area</B> Events]]></item>
+        <item><![CDATA[Road or Area <B>Websites</B>]]></item>
+        <item><![CDATA[Roam <B>EV Charging</B> Stations]]></item>
+        <item><![CDATA[<B>Traffic Monitoring</B> Sites]]></item>
+    </string-array>
+
+    <string-array name="filter_urls_by">
+        <item>@string/filter_url_show_all</item>
+        <item>@string/rca_common_north_island</item>
+        <item>@string/rca_common_south_island</item>
+    </string-array>
+
+    <string-array name="speed_locales">
+        <item>@string/speed_zone_locale_nationwide</item>
+        <item>@string/rca_common_north_island</item>
+        <item>@string/rca_common_south_island</item>
+        <item>@string/speed_zone_locale_offshore</item>
+    </string-array>
+
+</resources>

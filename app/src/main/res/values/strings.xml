@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_icon_desc">App icon</string>
+
+    <string name="app_name">Open Road</string>
+    <string name="app_alias">Open Road Datasets</string>
+
+    <string name="back_button_desc">Back</string>
+
+    <string name="bottom_sheet_dismiss_desc">Dismiss</string>
+
+    <string name="dataset_description"><![CDATA[<B>Description</B>: %s]]></string>
+    <string name="dataset_icon_desc">Dataset icon</string>
+    <string name="dataset_invalid">Request invalid</string>
+    <string name="dataset_list_item">Data: %s</string>
+    <string name="dataset_list_no_overview_map">No overview map for NSLR</string>
+    <string name="dataset_list_no_event_urls_map">No map : just Websites</string>
+    <string name="dataset_not_found_message"><![CDATA[<B>%s</B>
+        dataset not found</B>]]></string>
+    <string name="dataset_not_found_title">Dataset not found</string>
+    <string name="dataset_subtitle">%s (%d)</string>
+    <string name="dataset_subtitle_filtered">%s (%d/%d)</string>
+    <string name="dataset_title">Open Road Dataset</string>
+    <string name="dataset_unavailable">Dataset unavailable</string>
+
+    <string name="db_location_added">Location added</string>
+    <string name="db_location_cancelled">Action cancelled</string>
+    <string name="db_location_empty">No coords for zone!</string>
+    <string name="db_location_failed">An error occurred!</string>
+    <string name="db_location_not_found">Import db not found!</string>
+    <string name="db_location_updated">Location updated</string>
+
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_confirm">OK</string>
+    <string name="dialog_got_it">Got It</string>
+
+    <string name="district_list_item">%1$s (%2$d)</string>
+
+    <!-- Labels used for headers -->
+    <string name="feature_alternative_id"><![CDATA[<B>Alternative ID</B>: %s]]></string>
+    <string name="feature_charge_operator"><![CDATA[<B>Operator</B>: %s]]></string>
+    <string name="feature_charge_stn_name"><![CDATA[<B>Site name</B>: %s]]></string>
+    <string name="feature_charge_stn_addr"><![CDATA[<B>Address</B>: %s]]></string>
+    <string name="feature_event_comments"><![CDATA[<B>Event comments</B>: %s]]></string>
+    <string name="feature_event_desc"><![CDATA[<B>Event description</B>: %s]]></string>
+    <string name="feature_location_area"><![CDATA[<B>Location area</B>: %s]]></string>
+    <string name="feature_rca_name"><![CDATA[<B>RCA name</B>: %s]]></string>
+    <string name="feature_name"><![CDATA[<B>Road name</B>: %s]]></string>
+    <string name="feature_status_1"><![CDATA[<B>Status</B>: %s]]></string>
+    <string name="feature_joined"><![CDATA[<B>Joined</B>: %s]]></string>
+    <string name="feature_tla_location"><![CDATA[<B>Location</B>: %s]]></string>
+    <string name="feature_tla_name_1"><![CDATA[<B>TLA name</B>: %s]]></string>
+    <string name="feature_traffic_mon_snippet">Equipment: %s</string>
+    <string name="feature_traffic_mon_equip"><![CDATA[<B>Equipment</B>: %s]]></string>
+    <plurals name="feature_traffic_mon_lanes">
+        <item quantity="one"><![CDATA[<B>Lane</B>: %s]]></item>
+        <item quantity="other"><![CDATA[<B>Lanes</B>: %s]]></item>
+    </plurals>
+    <string name="feature_traffic_mon_region"><![CDATA[<B>Region</B>: %s]]></string>
+    <string name="feature_traffic_mon_type"><![CDATA[<B>Type</B>: %s]]></string>
+
+    <!-- Format used by iterator -->
+    <string name="feature_format"><![CDATA[<B>%1$s</B>: %2$s]]></string>
+    <!-- Labels used by iterator -->
+    <string name="feature_object_id">Object ID</string>
+    <string name="feature_shape_length">Shape length</string>
+    <string name="feature_status_2">Status</string>
+    <string name="feature_event_island">Event island</string>
+    <string name="feature_dir_line_dist_1">Direct line distance 1</string>
+    <string name="feature_dir_line_dist_2">Direct line distance 2</string>
+    <string name="feature_dir_line_dist_3">Direct line distance 3</string>
+    <string name="feature_alternative_route">Alternative route</string>
+    <string name="feature_event_type">Event type</string>
+    <string name="feature_expected_resolution">Expected resolution</string>
+    <string name="feature_impact">Impact</string>
+    <string name="feature_planned">Planned</string>
+    <string name="feature_restrictions">Restrictions</string>
+    <string name="feature_start_date">Start date</string>
+    <string name="feature_end_date">End date</string>
+    <string name="feature_information_source">Information source</string>
+    <string name="feature_supplier">Supplier</string>
+    <string name="feature_event_created">Event created</string>
+    <string name="feature_event_modified">Event modified</string>
+    <string name="feature_global_id">Global ID</string>
+    <string name="feature_event_id">Event ID</string>
+    <string name="feature_creation_date">Creation date</string>
+    <string name="feature_creator">Creator</string>
+    <string name="feature_edit_date">Edit date</string>
+    <string name="feature_editor">Editor</string>
+    <string name="feature_shape_length_2">Shape length 2</string>
+    <string name="feature_road_name">Road name</string>
+    <string name="feature_folder_path">Folder path</string>
+    <string name="feature_symbol_id">Symbol ID</string>
+    <string name="feature_alt_mode">Alt mode</string>
+    <string name="feature_base">Base</string>
+    <string name="feature_clamped">Clamped</string>
+    <string name="feature_extruded">Extruded</string>
+    <string name="feature_snippet">Snippet</string>
+    <string name="feature_pop_up_info">Pop up info</string>
+    <string name="feature_road">Road</string>
+    <string name="feature_x_start">X start</string>
+    <string name="feature_y_start">Y start</string>
+    <string name="feature_x_end">X end</string>
+    <string name="feature_y_end">Y end</string>
+    <string name="feature_owner">Owner</string>
+    <string name="feature_is_24_hours">Is 24 hours</string>
+    <string name="feature_car_park_count">Car park count</string>
+    <string name="feature_has_car_park_cost">Has car park cost</string>
+    <string name="feature_max_time_limit">Max time limit</string>
+    <string name="feature_has_tourist_attraction">Has tourist attraction</string>
+    <string name="feature_current_type">Current type</string>
+    <string name="feature_date_first_operational">Date first operational</string>
+    <string name="feature_number_of_connectors">Number of connectors</string>
+    <string name="feature_connectors_list">Connectors list</string>
+    <string name="feature_has_charging_cost">Has charging cost</string>
+    <string name="feature_sh">Sh</string>
+    <string name="feature_rs">Rs</string>
+    <string name="feature_rp">Rp</string>
+    <string name="feature_type">Type</string>
+    <string name="feature_accepted_days">Accepted days</string>
+    <string name="feature_site_ref">Site ref</string>
+    <string name="feature_site_type">Site type</string>
+    <string name="feature_percent_heavy">Percent heavy</string>
+    <string name="feature_aadt_5_years_ago">5 years ago</string>
+    <string name="feature_aadt_4_years_ago">4 years ago</string>
+    <string name="feature_aadt_3_years_ago">3 years ago</string>
+    <string name="feature_aadt_2_years_ago">2 years ago</string>
+    <string name="feature_aadt_1_year_ago">1 year ago</string>
+    <string name="feature_object_id_1">Object ID (1)</string>
+    <string name="feature_object_id_2">Object ID (2)</string>
+    <string name="feature_join_count">Join count</string>
+    <string name="feature_northing_double">Northing</string>
+    <string name="feature_easting_double">Easting</string>
+    <string name="feature_max_hpmv">Max HPMV</string>
+    <string name="feature_road_id">Road ID</string>
+    <string name="feature_island">Island</string>
+    <string name="feature_bridge_no_2">Bridge number (2)</string>
+    <string name="feature_bridge_no">Bridge number</string>
+    <string name="feature_bridge_id">Bridge ID</string>
+    <string name="feature_removed">Removed</string>
+    <string name="feature_structureName">Structure name</string>
+    <string name="feature_assetID">Asset ID</string>
+    <string name="feature_bsn">BSN</string>
+    <string name="feature_displacement">Displacement</string>
+    <string name="feature_reference_s">Reference</string>
+    <string name="feature_state_highway">State highway</string>
+    <string name="feature_structure_t">Structure (T)</string>
+    <string name="feature_structure_1">Structure (1)</string>
+    <string name="feature_network_area">Network area</string>
+    <string name="feature_network_a1">Network area (1)</string>
+    <string name="feature_year_const">Year of construction</string>
+    <string name="feature_speed_limit">Speed limit</string>
+    <string name="feature_bridge_owner">Bridge owner</string>
+    <string name="feature_easting_integer">Easting</string>
+    <string name="feature_northing_integer">Northing</string>
+    <string name="feature_id">ID</string>
+    <string name="feature_tla_name_2">TLA name</string>
+    <string name="feature_tla_id">TLA ID</string>
+    <string name="feature_shape_area">Shape area</string>
+    <string name="feature_non_injury">Non injury</string>
+    <string name="feature_mipr_index">MIPR Index</string>
+    <string name="feature_delegated">Delegated</string>
+    <!-- bridgeId1 -->
+    <string name="feature_bsn_1">BSN (1)</string>
+    <!-- sh1 -->
+    <!-- rs1 -->
+    <string name="feature_name_1">Name (1)</string>
+    <string name="feature_construction_date">Construction date</string>
+    <string name="feature_design_load">Design load</string>
+    <string name="feature_length">Length</string>
+    <string name="feature_max_span">Max span</string>
+    <string name="feature_min_span">Min span</string>
+    <string name="feature_max_foc">Max FOC</string>
+    <string name="feature_road_width">RoadWidth</string>
+    <string name="feature_x_coordinate">X coordinate</string>
+    <string name="feature_y_coordinate">Y coordinate</string>
+
+    <string name="filter_ev_city_name">%s (%d)</string>
+    <string name="filter_ev_other_towns">Other/small Towns</string>
+    <string name="filter_ev_sample_1">Auckland</string>
+    <string name="filter_ev_sample_2">Christchurch</string>
+    <string name="filter_ev_show_all">Show all Cities/Towns</string>
+    <string name="filter_mon_show_all">Show all Regions</string>
+    <string name="filter_rca_show_all">Show all Districts</string>
+    <string name="filter_url_show_all">Show both Islands</string>
+
+    <string name="loading_failed">Failed to load</string>
+    <string name="loading_from_ext_db">Importing from DB &#8230;</string>
+    <string name="loading_from_int_db">Loading from DB &#8230;</string>
+    <string name="loading_from_file">Loading file &#8230;</string>
+    <string name="loading_from_nzta">Downloading &#8230;</string>
+    <string name="loading_map">Initialising map &#8230;</string>
+    <string name="loading_retry">Retry</string>
+
+    <string name="menu_check_database">SpeedZone DB Used Space</string>
+    <string name="menu_dataset_desc">Full dataset Description</string>
+    <string name="menu_filter_ev_by">Filter list by City or Town</string>
+    <string name="menu_filter_rca_by">Filter list by District</string>
+    <string name="menu_filter_urls_by">Filter list by Island</string>
+    <string name="menu_filter_mon_by">Filter list by Region</string>
+    <string name="menu_locate_database">SpeedZone DB Location</string>
+    <string name="menu_settings_desc">App settings</string>
+    <string name="menu_restore_settings">Restore app Defaults</string>
+    <string name="menu_update_list">Update list from Cloud</string>
+    <string name="menu_toggle_desc">Toggle menu</string>
+    <string name="menu_view_all_map">View all on Map</string>
+    <string name="menu_view_filtered_map">View filtered on Map</string>
+      <string name="menu_zoom_both">Zoom New Zealand</string>
+      <string name="menu_zoom_current">Zoom current Zone</string>
+    <string name="menu_zoom_filter">Zoom filtered Items</string>
+     <string name="menu_zoom_north">Zoom North Island</string>
+     <string name="menu_zoom_south">Zoom South Island</string>
+
+    <string name="rca_common_north_island">North Island</string>
+    <string name="rca_common_south_island">South Island</string>
+    <string name="rca_link_additional_info">Additional info</string>
+    <string name="rca_no_further_info">Long press to Open</string>
+    <string name="rca_open_in_browser">Open in Browser</string>
+    <string name="rca_prog_incl_desc">District colour</string>
+    <string name="rca_urls_subtitle">District Council Websites</string>
+
+    <string name="settings_reset_message"><![CDATA[This action
+        will reset <B>all</B> current settings (including
+        filters) to the app default values]]></string>
+          <string name="setting_disable_popups">Disable popups on Map click</string>
+     <string name="setting_show_satellite_view">Show satellite view on Maps</string>
+
+    <!-- Strings specifically for our BottomSheetSpeedZoneDb -->
+    <string name="speed_limit_bs_clear">Clear Internal Database</string>
+    <string name="speed_limit_bs_clear_confirm">This action will clear all
+        Speed Zone coordinates from the Internal database &#8230; continue?</string>
+    <plurals name="speed_limit_bs_common_zones">
+        <item quantity="one"><![CDATA[(coords for <B>%s</B> speed zone)]]></item>
+        <item quantity="other"><![CDATA[(coords for <B>%s</B> speed zones)]]></item>
+    </plurals>
+    <string name="speed_limit_bs_delete">Delete External Database</string>
+    <string name="speed_limit_bs_delete_confirm">This action will completely
+        remove the External database, requiring a redownload &amp;
+        will render the Speed Zone map unusable &#8230; continue?</string>
+    <string name="speed_limit_bs_title">Speed Limit Zone Database</string>
+    <string name="speed_limit_bs_external"><![CDATA[<B>External
+        database path</B>:\n%s]]></string>
+    <string name="speed_limit_bs_ext_rows"><![CDATA[<B>External
+        database records</B>:\n%s]]></string>
+    <string name="speed_limit_bs_ext_space"><![CDATA[<B>External
+        database size</B>:\n%s]]></string>
+    <string name="speed_limit_bs_int_rows"><![CDATA[<B>Internal
+        database records</B>:\n%s]]></string>
+    <string name="speed_limit_bs_int_space"><![CDATA[<B>Internal
+        database size</B>:\n%s]]></string>
+    <!-- End BottomSheetSpeedZoneDb -->
+    <string name="speed_limit_zone_name"><![CDATA[<B>Zone name</B>: %s]]></string>
+    <string name="speed_limit_zone_title">Zone: %s</string>
+    <string name="speed_limit_zone_wait">Waiting for Zone info &#8230;</string>
+    <string name="speed_zone_cat_name"><![CDATA[<B>Category</B>: %s]]></string>
+    <string name="speed_zone_list_item"><![CDATA[<B>District name</B>: %s]]></string>
+    <string name="speed_zone_locale_nationwide">Nationwide</string>
+    <string name="speed_zone_locale_offshore">Offshore</string>
+    <string name="speed_zone_location"><![CDATA[<B>Locale</B>: %s]]></string>
+    <!-- Extension function formatWithComma() returns a String -->
+    <string name="speed_zone_item_count"><![CDATA[<B>Zones</B>: %s]]></string>
+    <string name="speed_zone_reason_subtitle">NSLR: %s (%d)</string>
+    <string name="speed_zone_reason"><![CDATA[<B>Reason for limit</B>: %s]]></string>
+    <string name="speed_zone_unspecified">(Not specified)</string>
+    <string name="speed_zone_val"><![CDATA[<B>Speed limit</B>: %s]]></string>
+    <!-- Labels used by iterator -->
+    <string name="speed_zone_geometry_cert_id">Geometry certified ID</string>
+    <string name="speed_zone_id">Zone ID</string>
+    <string name="speed_zone_reference_id">RCA zone reference ID</string>
+    <string name="speed_zone_reference_name">RCA zone reference name</string>
+    <string name="speed_zone_legal_reference">Legal reference</string>
+    <string name="speed_zone_legal_instrument_title">Legal instrument title</string>
+    <string name="speed_zone_legal_instrument_url">Legal instrument URL</string>
+    <string name="speed_zone_management_plan_name">Speed management plan name</string>
+    <string name="speed_zone_management_plan_url">Speed management plan URL</string>
+    <string name="speed_zone_category_name">Speed category name</string>
+    <string name="speed_zone_value">Speed limit value</string>
+    <string name="speed_zone_max_value">Zone max value</string>
+    <string name="speed_zone_min_value">Zone min value</string>
+    <string name="speed_zone_variable_speed">Zone variable speed</string>
+    <string name="speed_zone_reason_name">Zone reason name</string>
+    <string name="speed_zone_structure_type_name">Zone structure type</string>
+    <string name="speed_zone_lane_purpose_name">Zone lane purpose</string>
+    <string name="speed_zone_seasonal_recur">Seasonal recurrence</string>
+    <string name="speed_zone_description">Zone description</string>
+    <string name="speed_zone_start_date">Start date</string>
+    <string name="speed_zone_end_date">End date</string>
+    <string name="speed_zone_when_effective">When effective</string>
+    <string name="speed_zone_when_ineffective">When ineffective</string>
+    <string name="speed_zone_separate_lane_speeds">Separate lane speeds</string>
+    <string name="speed_zone_var_prod_description">Variable product description</string>
+    <string name="speed_zone_name">Zone name</string>
+
+    <string name="text_undefined">Undefined</string>
+
+    <string name="traffic_mon_pdf_title">Traffic Monitoring for State Highways</string>
+
+</resources>

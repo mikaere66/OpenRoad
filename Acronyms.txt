@@ -1,0 +1,8 @@
+
+NSLR: National Speed Limit Register
+
+RCA: Road Controlling Authority
+
+SH: State Highway
+
+SOSL: Setting of Speed Limits (2024)
